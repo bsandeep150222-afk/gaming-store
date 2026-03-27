@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | Blue Store</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <div class="container">
+      <div class="navbar">
+        <div class="logo">
+          <img src="logo.png" alt="logo" width="120px" />
+        </div>
+
+        <nav>
+          <ul id="menuitems">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="#">Category</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="account.html">Account</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-icons">
+          <div class="search-box">
+            <input type="text" placeholder="Search products..." />
+            <ion-icon name="search-outline"></ion-icon>
+          </div>
+
+          <a href="#" class="icon-btn">
+            <ion-icon name="heart-outline"></ion-icon>
+          </a>
+
+          <a href="cart.html" class="icon-btn cart-icon">
+            <ion-icon name="cart-outline"></ion-icon>
+            <span class="cart-count">0</span>
+          </a>
+
+          <a href="account.html" class="icon-btn">
+            <ion-icon name="person-outline"></ion-icon>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS PAGE -->
+    <div class="small-container">
+      <div class="products-header">
+        <h2>All Products</h2>
+        <select>
+          <option>Default Sorting</option>
+          <option>Sort by Price</option>
+          <option>Sort by Popularity</option>
+          <option>Sort by Rating</option>
+          <option>Newest First</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div class="col-4">
+          <img src="s.png" alt="Speaker" />
+          <h4>2.1 Multimedia Speaker System</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon>
+          </div>
+          <p>$99.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="k.webp" alt="Keyboard" />
+          <h4>Mechanical RGB Gaming Keyboard</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon>
+          </div>
+          <p>$50.00</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="h.webp" alt="Headset" />
+          <h4>Gaming Headset with Microphone</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star-half"></ion-icon>
+          </div>
+          <p>$19.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="m.webp" alt="Monitor" />
+          <h4>Samsung Odyssey Neo G9 Curved Gaming Monitor</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon>
+          </div>
+          <p>$999.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="c.webp" alt="Chair" />
+          <h4>Gaming Chair Limited Edition</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon>
+          </div>
+          <p>$499.00</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="k.webp" alt="Mouse Pad" />
+          <h4>RGB Gaming Mouse Pad</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star-outline"></ion-icon>
+          </div>
+          <p>$25.00</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="h.webp" alt="Earbuds" />
+          <h4>Wireless Gaming Earbuds</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon
+            ><ion-icon name="star-half"></ion-icon
+            ><ion-icon name="star-outline"></ion-icon>
+          </div>
+          <p>$79.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="m.webp" alt="Display" />
+          <h4>4K Ultra Gaming Display</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon
+            ><ion-icon name="star-half"></ion-icon>
+          </div>
+          <p>$799.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="page-btn">
+        <span>1</span>
+        <span>2</span>
+        <span>3</span>
+        <span>→</span>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col-1">
+            <h3>Download Our App</h3>
+            <p>Download app for Android and iOS mobile phones.</p>
+          </div>
+
+          <div class="footer-col-2">
+            <img src="logo.png" alt="logo" />
+            <p>
+              Our purpose is to make gaming stylish, powerful, and affordable.
+            </p>
+          </div>
+
+          <div class="footer-col-3">
+            <h3>Useful Links</h3>
+            <ul>
+              <li>Coupons</li>
+              <li>Blog Post</li>
+              <li>Return Policy</li>
+              <li>Join Affiliate</li>
+            </ul>
+          </div>
+
+          <div class="footer-col-4">
+            <h3>Follow Us</h3>
+            <ul>
+              <li>Facebook</li>
+              <li>Instagram</li>
+              <li>Twitter</li>
+              <li>YouTube</li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <p class="copyright">© 2026 Blue Store. All Rights Reserved.</p>
+      </div>
+    </div>
+
+    <!-- Ion Icons -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

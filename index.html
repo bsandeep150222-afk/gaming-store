@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHOPPING WEBSITE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <div class="header">
+      <div class="container">
+        <div class="navbar">
+          <div class="logo">
+            <img src="logo.png" alt="logo" width="120px" />
+          </div>
+
+          <nav>
+            <ul id="menuitems">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="#">Category</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="account.html">Account</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-icons">
+            <div class="search-box">
+              <input type="text" placeholder="Search products..." />
+              <ion-icon name="search-outline"></ion-icon>
+            </div>
+
+            <a href="#" class="icon-btn">
+              <ion-icon name="heart-outline"></ion-icon>
+            </a>
+
+            <a href="cart.html" class="icon-btn cart-icon">
+              <ion-icon name="cart-outline"></ion-icon>
+              <span class="cart-count">0</span>
+            </a>
+
+            <a href="account.html" class="icon-btn">
+              <ion-icon name="person-outline"></ion-icon>
+            </a>
+          </div>
+        </div>
+
+        <!-- HERO -->
+        <div class="row">
+          <div class="col-2">
+            <h1>
+              Give your gaming <br />
+              a new style
+            </h1>
+            <p>
+              Success isn't always about greatness. It's about consistency.
+              Consistent <br />hard work gains success. Greatness will come.
+            </p>
+            <a href="products.html" class="btn">Explore Now &#8594;</a>
+          </div>
+          <div class="col-2">
+            <img src="game.jpeg" alt="banner" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CATEGORIES -->
+    <div class="categories">
+      <div class="small-container">
+        <h2 class="title">Shop by Category</h2>
+        <div class="row">
+          <div class="col-3">
+            <img
+              src="Suevery-Gaming-PC-Desktop-AMD-Ryzen-5-5500-Radeon-RX-6500XT-4GB-16GB-DDR4-1TB-NVMe-SSD-Wifi-6-White_301c0f7e-9645-4baa-b3fa-05998a2587da.bd9fd823b6abfbacb58b8bee6ce51aae.webp"
+              alt="Gaming PC"
+            />
+            <h3>Gaming PCs</h3>
+          </div>
+          <div class="col-3">
+            <img
+              src="Logitech-G29-Gaming-Wheel-for-Playstation-bundle-with-Driving-Force-Shifter_5f8087f7-6d17-4252-a01d-3308ecd5ed64.9fc2419cc552889104f0122d08ee9271.webp"
+              alt="Gaming Wheel"
+            />
+            <h3>Gaming Wheels</h3>
+          </div>
+          <div class="col-3">
+            <img
+              src="Wireless-Gaming-Mouse-16000-DPI-Adjustable-Bluetooth-5-2-2-4GHz-Dual-Mode-Lightweight-10-Buttons-RGB-Lighting-PC-Gaming-Office-Muzpu-Black_730ef869-1d65-4357-ae77-b906a410d248.add2408dd52e93f40f9a765668f4d80.webp"
+              alt="Gaming Mouse"
+            />
+            <h3>Gaming Accessories</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEATURED PRODUCTS -->
+    <div class="small-container">
+      <h2 class="title">Featured Products</h2>
+      <div class="row">
+        <div class="col-4">
+          <img src="s.png" alt="Speaker" />
+          <h4>2.1 Multimedia Speaker System</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+          <p>$99.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="k.webp" alt="Keyboard" />
+          <h4>Mechanical RGB Gaming Keyboard</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+          <p>$50.00</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="h.webp" alt="Headset" />
+          <h4>Gaming Headset with Microphone</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star-half"></ion-icon>
+          </div>
+          <p>$19.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="m.webp" alt="Monitor" />
+          <h4>Samsung Odyssey Neo G9 Curved Gaming Monitor</h4>
+          <div class="rating">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+          <p>$999.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEW ARRIVALS -->
+    <div class="small-container">
+      <h2 class="title">New Arrivals</h2>
+      <div class="row">
+        <div class="col-4">
+          <img src="RGB Gaming Mouse Pad.jpeg" alt="Mouse Pad" />
+          <h4>RGB Gaming Mouse Pad</h4>
+          <p>$25.00</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="Wireless Gaming Earbuds.jpeg" alt="Earbuds" />
+          <h4>Wireless Gaming Earbuds</h4>
+          <p>$79.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="Portable Bluetooth Speaker.jpeg" alt="Speaker" />
+          <h4>Portable Bluetooth Speaker</h4>
+          <p>$49.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+
+        <div class="col-4">
+          <img src="4K Ultra Gaming Display.jpeg" alt="Display" />
+          <h4>4K Ultra Gaming Display</h4>
+          <p>$799.99</p>
+          <a href="#" class="small-btn">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- OFFER -->
+    <div class="offer">
+      <div class="small-container">
+        <div class="row">
+          <div class="col-2">
+            <img src="c.webp" alt="special offer" class="offer-img" />
+          </div>
+          <div class="col-2">
+            <p>Exclusively rare in the world — only available in Blue Store</p>
+            <h1>Gaming Chair Limited Edition</h1>
+            <small>
+              This limited edition gaming chair is designed for players who want
+              luxury, comfort, and style in one setup. Built with premium
+              materials and ergonomic support, it is the perfect centerpiece for
+              any serious gaming station.
+            </small>
+            <br />
+            <a href="#" class="small-btn">Add to Cart</a>
+            <p class="offer-price">$499</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- REVIEWS -->
+    <div class="testimonial">
+      <div class="small-container">
+        <h2 class="title">Customer Reviews</h2>
+        <div class="row">
+          <div class="col-3 review-card">
+            <p>
+              "Amazing products and very fast delivery. Highly recommended!"
+            </p>
+            <h3>- Ahmed</h3>
+          </div>
+          <div class="col-3 review-card">
+            <p>
+              "The gaming accessories are high quality and worth the price."
+            </p>
+            <h3>- Sara</h3>
+          </div>
+          <div class="col-3 review-card">
+            <p>"Best gaming website design and shopping experience!"</p>
+            <h3>- Ali</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="newsletter">
+      <div class="small-container newsletter-box">
+        <h2>Subscribe to our Newsletter</h2>
+        <p>
+          Get the latest deals, offers, and new arrivals directly in your inbox.
+        </p>
+        <form>
+          <input type="email" placeholder="Enter your email" />
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col-1">
+            <h3>Download Our App</h3>
+            <p>Download app for Android and iOS mobile phones.</p>
+          </div>
+
+          <div class="footer-col-2">
+            <img src="logo.png" alt="logo" />
+            <p>
+              Our purpose is to make gaming stylish, powerful, and affordable.
+            </p>
+          </div>
+
+          <div class="footer-col-3">
+            <h3>Useful Links</h3>
+            <ul>
+              <li>Coupons</li>
+              <li>Blog Post</li>
+              <li>Return Policy</li>
+              <li>Join Affiliate</li>
+            </ul>
+          </div>
+
+          <div class="footer-col-4">
+            <h3>Follow Us</h3>
+            <ul>
+              <li>Facebook</li>
+              <li>Instagram</li>
+              <li>Twitter</li>
+              <li>YouTube</li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <p class="copyright">© 2026 Blue Store. All Rights Reserved.</p>
+      </div>
+    </div>
+
+    <!-- Ion Icons -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
